@@ -1,0 +1,55 @@
+{
+ "n_tags": 57,
+ "window_s": 30,
+ "quantile": 0.999,
+ "detectors": {
+  "Range check": {
+   "precision": 0.3978940217391304,
+   "recall": 0.6546328378227338,
+   "f1": 0.4949507753411923,
+   "events": 50,
+   "detected": 46,
+   "event_recall": 0.92,
+   "event_ci": [
+    0.8116149745493629,
+    0.9684509967442093
+   ],
+   "median_delay_s": 12.5,
+   "false_per_hour": 0.027688189961492905,
+   "localised": 46,
+   "localisable": 46
+  },
+  "PCA residual": {
+   "precision": 0.7585996025072619,
+   "recall": 0.5545993070302895,
+   "f1": 0.6407541322314049,
+   "events": 50,
+   "detected": 41,
+   "event_recall": 0.82,
+   "event_ci": [
+    0.6920368054529739,
+    0.902299172675462
+   ],
+   "median_delay_s": 29.0,
+   "false_per_hour": 0.05537637992298581,
+   "localised": 29,
+   "localisable": 41
+  },
+  "Consistency model": {
+   "precision": 0.7624813153961136,
+   "recall": 0.570135240862859,
+   "f1": 0.6524269361130652,
+   "events": 50,
+   "detected": 43,
+   "event_recall": 0.86,
+   "event_ci": [
+    0.738135428014719,
+    0.9304925473797714
+   ],
+   "median_delay_s": 25.0,
+   "false_per_hour": 0.06460577657681678,
+   "localised": 34,
+   "localisable": 43
+  }
+ }
+}
